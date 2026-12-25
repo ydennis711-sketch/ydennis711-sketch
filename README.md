@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Dennis
 
-<!--
-**ydennis711-sketch/ydennis711-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a computer science student at the University of Ottawa with a minor in business, graduating in April 2029. I'm looking for a **software co-op or internship for summer 2027**.
 
-Here are some ideas to get you started:
+- **Languages:** Java, Kotlin, Python
+- **Tools:** Git, GitHub, SQLite, VS Code, Pygame Zero
+- **Last summer:** taught programming, game development and robotics at Code Ninjas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- **Two-Player Soccer:** a two-player game in Python
+- **Space Invaders:** my version of the arcade game in Python
+- **StudyHub:** an Android app in Kotlin, built with a team. I made the study group features.
+
+## Contact
+
+- ydennis711@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/dennis-yeboah-a863b9303/)
