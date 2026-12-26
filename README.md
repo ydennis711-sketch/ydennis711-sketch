@@ -2,14 +2,16 @@
 
 I'm a computer science student at the University of Ottawa with a minor in business, graduating in April 2029. I'm looking for a **software co-op or internship for summer 2027**.
 
+**Portfolio:** [ydennis711-sketch.github.io](https://ydennis711-sketch.github.io)
+
 - **Languages:** Java, Kotlin, Python
 - **Tools:** Git, GitHub, SQLite, VS Code, Pygame Zero
 - **Last summer:** taught programming, game development and robotics at Code Ninjas
 
 ## Projects
 
-- **Two-Player Soccer:** a two-player game in Python
-- **Space Invaders:** my version of the arcade game in Python
+- **[Two-Player Soccer](https://github.com/ydennis711-sketch/two-player-soccer):** a two-player game in Python
+- **[Space Invaders](https://github.com/ydennis711-sketch/space-invaders):** my version of the arcade game in Python
 - **StudyHub:** an Android app in Kotlin, built with a team. I made the study group features.
 
 ## Contact
